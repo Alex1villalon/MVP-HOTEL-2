@@ -1,0 +1,5 @@
+{
+  "name": "Registro Huespedes App",
+  "description": "Aplicación para el registro de huéspedes con captura de DNI y sincronización con Google Sheets.",
+  "requestFramePermissions": ["camera"]
+}
